@@ -1,0 +1,285 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "d43e144c-9ca2-439d-a06d-2cbe69cb458d",
+   "metadata": {},
+   "source": [
+    "Moyenne semestre 1"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 18,
+   "id": "a6103b9c-f808-47c2-b654-18f57921515b",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "moyenne UE 1 : 14.486725663716815\n"
+     ]
+    }
+   ],
+   "source": [
+    "\n",
+    "import matplotlib.pyplot as plt \n",
+    "import numpy as np\n",
+    "\n",
+    "def calcul_moyenne_ue1(note_ue1, coeff_ue1):\n",
+    "    total_points = 0\n",
+    "    total_coeff = 0\n",
+    "\n",
+    "    for matiere, note in note_ue1.items():\n",
+    "        coeff = coeff_ue1[matiere]\n",
+    "        total_points += coeff * note\n",
+    "        total_coeff += coeff\n",
+    "    \n",
+    "    moyenne1 = total_points / total_coeff\n",
+    "    return moyenne1\n",
+    "\n",
+    "# dictionnaire regroupant les coefficients ue1\n",
+    "coeff_ue1 = {\"R101\": 10,\n",
+    "            \"R102\": 10,\n",
+    "            \"R103\": 7,\n",
+    "            \"R104\": 7,\n",
+    "            \"R106\": 5,\n",
+    "            \"R108\": 6,\n",
+    "            \"R110\": 5,\n",
+    "            \"R111\": 4,\n",
+    "            \"R112\": 2,\n",
+    "            \"R113\": 5,\n",
+    "            \"R114\": 5,\n",
+    "            \"SAE11\": 20,\n",
+    "            \"SAE12\": 20,\n",
+    "            \"SAE16\": 7,\n",
+    "           }\n",
+    "\n",
+    "# dictionnaire regroupant les notes ue1\n",
+    "note_ue1 = {\"R101\": 13,\n",
+    "           \"R102\": 14,\n",
+    "           \"R103\": 11,\n",
+    "           \"R104\": 10,\n",
+    "           \"R106\": 20,\n",
+    "           \"R108\": 16,\n",
+    "           \"R110\": 10,\n",
+    "           \"R111\": 13,\n",
+    "           \"R112\": 18,\n",
+    "           \"R113\": 12,\n",
+    "           \"R114\": 11,\n",
+    "           \"SAE11\": 19,\n",
+    "           \"SAE12\": 15,\n",
+    "           \"SAE16\": 13,\n",
+    "          }\n",
+    "\n",
+    "moyenne_ue1 = calcul_moyenne_ue1(note_ue1, coeff_ue1)\n",
+    "print(f\"moyenne UE 1 : {moyenne_ue1}\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 19,
+   "id": "964a6bb9-41d6-487b-98d8-a63692e6cfd2",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "moyenne UE 2 : 16.213483146067414\n"
+     ]
+    }
+   ],
+   "source": [
+    "def calcul_moyenne_ue2(note_ue2, coeff_ue2):\n",
+    "    total_points = 0\n",
+    "    total_coeff = 0\n",
+    "\n",
+    "    for matiere, note in note_ue2.items():\n",
+    "        coeff = coeff_ue2[matiere]\n",
+    "        total_points += coeff * note\n",
+    "        total_coeff += coeff\n",
+    "    \n",
+    "    moyenne2 = total_points / total_coeff\n",
+    "    return moyenne2\n",
+    "\n",
+    "#dictionnaire regroupant les coefficients ue2\n",
+    "coeff_ue2 = {\"R101\":4,\n",
+    "             \"R103\":2,\n",
+    "             \"R104\":8,\n",
+    "             \"R105\":6,\n",
+    "             \"R110\":5,\n",
+    "             \"R111\":5,\n",
+    "             \"R112\":2,\n",
+    "             \"R113\":9,\n",
+    "             \"R114\":9,\n",
+    "             \"R115\":3,\n",
+    "             \"SAE13\":29,\n",
+    "             \"SAE16\":7} \n",
+    "\n",
+    "\n",
+    "# dictionnaire regroupant les notes ue2\n",
+    "note_ue2 = {\"R101\":12,\n",
+    "            \"R103\":14,\n",
+    "            \"R104\":11,\n",
+    "            \"R105\":16,\n",
+    "            \"R110\":20,\n",
+    "            \"R111\":14,\n",
+    "            \"R112\":15,\n",
+    "            \"R113\":17,\n",
+    "            \"R114\":14,\n",
+    "            \"R115\":11,\n",
+    "            \"SAE13\":20,\n",
+    "            \"SAE16\":13}\n",
+    "\n",
+    "moyenne_ue2 = calcul_moyenne_ue2(note_ue2, coeff_ue2)\n",
+    "print(f\"moyenne UE 2 : {moyenne_ue2}\")\n",
+    "         \n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "e9b31ca6-5cdd-40aa-8c20-c3806e4095b5",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "moyenne UE 3 : 13.887755102040817\n"
+     ]
+    }
+   ],
+   "source": [
+    "def calcul_moyenne_ue3(note_ue3, coeff_ue3):\n",
+    "    total_points = 0\n",
+    "    total_coeff = 0\n",
+    "\n",
+    "    for matiere, note in note_ue3.items():\n",
+    "        coeff = coeff_ue3[matiere]\n",
+    "        total_points += coeff * note\n",
+    "        total_coeff += coeff\n",
+    "    \n",
+    "    moyenne3 = total_points / total_coeff\n",
+    "    return moyenne3\n",
+    "\n",
+    "#dictionnaire regroupant les coefficients ue3\n",
+    "coeff_ue3 = {\"R101\":4,\n",
+    "             \"R103\":2,\n",
+    "             \"R106\":5,\n",
+    "             \"R107\":15,\n",
+    "             \"R108\":6,\n",
+    "             \"R109\":4,\n",
+    "             \"R110\":5,\n",
+    "             \"R111\":5,\n",
+    "             \"R112\":2,\n",
+    "             \"R115\":3,\n",
+    "             \"SAE14\":20,\n",
+    "             \"SAE15\":20,\n",
+    "             \"SAE16\":7}\n",
+    " \n",
+    "\n",
+    "# dictionnaire regroupant les notes ue3\n",
+    "note_ue3 = {\"R101\":14,\n",
+    "            \"R103\":13,\n",
+    "            \"R106\":16,\n",
+    "            \"R107\":17,\n",
+    "            \"R108\":19,\n",
+    "            \"R109\":7,\n",
+    "            \"R110\":4,\n",
+    "            \"R111\":9,\n",
+    "            \"R112\":11,\n",
+    "            \"R115\":14,\n",
+    "            \"SAE14\":14,\n",
+    "            \"SAE15\":13,\n",
+    "            \"SAE16\":19}\n",
+    "moyenne_ue3 = calcul_moyenne_ue3(note_ue3, coeff_ue3)\n",
+    "print(f\"moyenne UE 3 : {moyenne_ue3}\")\n",
+    "         \n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 6,
+   "id": "40d451d8-19a0-4d7b-ae29-0219ea2fe301",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "image/png": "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wuPj73//e2zZsiXGjBkz4PiYMWOip6dnm/M7Ojpi9uzZ2xxva2srejR4x/+21HsChriW/+MapM5aancNbtiwIVo+4PkLj493lUqlAfvVanWbYxERs2bNipkzZ/bvb926NV577bUYNWrUds/nP9fX1xdtbW3R3d0dzc3N9R6HIcg1yGDgOqyNarUaGzZsiNbW1g88t/D4+NjHPhbDhg3b5i7HunXrtrkbEhFRLpejXC4POLbnnnsWPRb/orm52f9w1JVrkMHAdVi8D7rj8a7CP3C66667xsSJE2PJkiUDji9ZsiSOO+64opcDABpMTd52mTlzZnzta1+LI488Mo499ti4/fbbY+3atXHJJZfUYjkAoIHUJD7OOuus+Mc//hHXX399vPrqqzFhwoT49a9/Hfvtt18tluNDKpfLce21127zNhdkcQ0yGLgO669U/TA/EwMAUBDf7QIApBIfAEAq8QEApBIfAEAq8TGELFu2LIYNGxannHJKvUdhiLnggguiVCr1b6NGjYpTTjklnnvuuXqPxhDS09MT06dPjwMOOCDK5XK0tbXFtGnTYunSpfUebcgRH0PInXfeGdOnT48nn3wy1q5dW+9xGGJOOeWUePXVV+PVV1+NpUuXxvDhw+P000+v91gMEX/9619j4sSJ8fDDD8ctt9wSzz//fCxevDgmT54c7e3t9R5vyPGjtkPEpk2bYuzYsdHZ2RnXXnttHHrooXHNNdfUeyyGiAsuuCBef/31ePDBB/uPPfHEE3HiiSfGunXr4uMf/3j9hmNIOPXUU+O5556LVatWxYgRIwY89vrrr/taj2TufAwRCxcujIMOOigOOuigOO+88+Kuu+76UF97DLWwcePGuO++++LAAw+MUaNG1XscdnKvvfZaLF68ONrb27cJjwjfJ1YPNftWWwaX+fPnx3nnnRcR79z+3rhxYyxdujROOumkOk/GULFo0aL46Ec/GhH//07cokWLYpdd/BuI2lq9enVUq9U4+OCD6z0K/4//64eAVatWxR/+8Ic4++yzIyJi+PDhcdZZZ8Wdd95Z58kYSiZPnhxdXV3R1dUVv//972PKlCkxderUePnll+s9Gju5d+/ylkqlOk/Cu9z5GALmz58fmzdvjk984hP9x6rVanzkIx+J9evXx1577VXH6RgqRowYEQceeGD//sSJE6OlpSXuuOOOuOGGG+o4GTu78ePHR6lUihdeeCHOOOOMeo9DuPOx09u8eXPcc8898YMf/KD/X51dXV3x7LPPxn777Rf33XdfvUdkiCqVSrHLLrvEm2++We9R2MmNHDkyPve5z8WPf/zj2LRp0zaPv/766/lDDXHiYye3aNGiWL9+fVx00UUxYcKEAduZZ54Z8+fPr/eIDBGVSiV6enqip6cnXnjhhZg+fXps3Lgxpk2bVu/RGAJuu+222LJlSxx99NHxi1/8Il566aV44YUX4oc//GEce+yx9R5vyBEfO7n58+fHSSedFC0tLds89qUvfSm6urpi5cqVdZiMoWbx4sUxduzYGDt2bBxzzDHR2dkZP//5z2PSpEn1Ho0hYNy4cbFy5cqYPHlyfOc734kJEybEySefHEuXLo158+bVe7whx+/5AABSufMBAKQSHwBAKvEBAKQSHwBAKvEBAKQSHwBAKvEBAKQSHwBAKvEBAKQSHwBAKvEBAKQSHwBAqv8LNOPZsC8WswIAAAAASUVORK5CYII=",
+      "text/plain": [
+       "<Figure size 640x480 with 1 Axes>"
+      ]
+     },
+     "metadata": {},
+     "output_type": "display_data"
+    }
+   ],
+   "source": [
+    "import matplotlib.pyplot as plt\n",
+    "import numpy as np \n",
+    "\n",
+    "def get_color(value):\n",
+    "    if value >=10:\n",
+    "        return 'green'\n",
+    "    elif value < 10 and value >= 8:\n",
+    "        return 'Orange'\n",
+    "    else :\n",
+    "        return 'Red'\n",
+    "\n",
+    "colors= [get_color(val) for val in [8,15,5]]\n",
+    "plt.bar(['A','B','C'],[8,12,6], color=colors)\n",
+    "plt.savefig(\"A.jpg\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "326d9a7d-5535-41be-96aa-841bfbb4a279",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "6a166e11-3907-48ad-96ce-6929bb85f4fd",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "fede8896-f665-43a3-812c-9e5371ac4c01",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
